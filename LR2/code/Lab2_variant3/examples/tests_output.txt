@@ -1,0 +1,14 @@
+test_abstract_class (lab_python_oop.test_figures.FigureTests.test_abstract_class) ... ok
+test_class_names (lab_python_oop.test_figures.FigureTests.test_class_names) ... ok
+test_color_property (lab_python_oop.test_figures.FigureTests.test_color_property) ... ok
+test_general_area (lab_python_oop.test_figures.FigureTests.test_general_area) ... ok
+test_inheritance (lab_python_oop.test_figures.FigureTests.test_inheritance) ... ok
+test_invalid_dimensions (lab_python_oop.test_figures.FigureTests.test_invalid_dimensions) ... ok
+test_variant3_circle (lab_python_oop.test_figures.FigureTests.test_variant3_circle) ... ok
+test_variant3_rectangle (lab_python_oop.test_figures.FigureTests.test_variant3_rectangle) ... ok
+test_variant3_square (lab_python_oop.test_figures.FigureTests.test_variant3_square) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+OK
