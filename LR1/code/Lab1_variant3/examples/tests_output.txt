@@ -1,0 +1,17 @@
+test_discriminant (test_lab1.SolverTests.test_discriminant) ... ok
+test_four_roots (test_lab1.SolverTests.test_four_roots) ... ok
+test_interactive_mode (test_lab1.SolverTests.test_interactive_mode) ... ok
+test_invalid_cli_and_prompt (test_lab1.SolverTests.test_invalid_cli_and_prompt) ... ok
+test_negative_repeated_y (test_lab1.SolverTests.test_negative_repeated_y) ... ok
+test_no_real_roots (test_lab1.SolverTests.test_no_real_roots) ... ok
+test_positive_repeated_y (test_lab1.SolverTests.test_positive_repeated_y) ... ok
+test_two_roots (test_lab1.SolverTests.test_two_roots) ... ok
+test_zero_a_and_b_no_roots (test_lab1.SolverTests.test_zero_a_and_b_no_roots) ... ok
+test_zero_a_both_roots (test_lab1.SolverTests.test_zero_a_both_roots) ... ok
+test_zero_double_root (test_lab1.SolverTests.test_zero_double_root) ... ok
+test_zero_identity (test_lab1.SolverTests.test_zero_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.060s
+
+OK
