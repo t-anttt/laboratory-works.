@@ -1,0 +1,44 @@
+digraph UML {
+  graph [rankdir=LR, bgcolor="white", pad="0.25", nodesep="0.35", ranksep="0.65", fontsize=12, fontname="DejaVu Sans", label="ЛР №5 · UML-диаграмма классов · вариант 3", labelloc=t];
+  node [shape=record, style="filled", fillcolor="#f7f9fc", color="#70859c", fontname="DejaVu Sans", fontsize=10, margin="0.12,0.07"];
+  edge [fontname="DejaVu Sans", fontsize=9, arrowsize=0.7, color="#526980"];
+  subgraph cluster_geom {
+     label="Фигуры (основа ЛР №2)"; fontname="DejaVu Sans"; color="#b7c8dc";
+     Figure [label="{«abstract» Figure|+ area()\l+ perimeter()\l+ scale()\l}", fillcolor="#dfeafa"];
+     Circle [label="{Circle|+ radius\l+ area()\l+ perimeter()\l}"];
+     Rectangle [label="{Rectangle|+ width, height\l+ area()\l+ perimeter()\l}"];
+     Triangle [label="{Triangle|+ a, b, c\l+ area()\l+ perimeter()\l}"];
+     Circle -> Figure [arrowhead=empty]; Rectangle -> Figure [arrowhead=empty]; Triangle -> Figure [arrowhead=empty];
+  }
+  subgraph cluster_factory {
+     label="Порождающий · Фабричный метод"; fontname="DejaVu Sans"; color="#b7c8dc";
+     FigureCreator [label="{«abstract» FigureCreator|+ create() : Figure\l}", fillcolor="#dfeafa"];
+     CircleCreator [label="{CircleCreator|+ create()\l}"];
+     RectangleCreator [label="{RectangleCreator|+ create()\l}"];
+     TriangleCreator [label="{TriangleCreator|+ create()\l}"];
+     ShapeFactory [label="{ShapeFactory|+ create(kind, dimensions)\l}", fillcolor="#fff0cc"];
+     CircleCreator -> FigureCreator [arrowhead=empty]; RectangleCreator -> FigureCreator [arrowhead=empty]; TriangleCreator -> FigureCreator [arrowhead=empty];
+     ShapeFactory -> FigureCreator [style=dashed, label="выбирает"];
+  }
+  subgraph cluster_decor {
+    label="Структурный · Декоратор"; fontname="DejaVu Sans"; color="#b7c8dc";
+    FigureDecorator [label="{FigureDecorator|_figure : Figure\l+ area()\l+ perimeter()\l}", fillcolor="#dfeafa"];
+    LabeledFigure [label="{LabeledFigure|_label : str\l+ describe()\l}"];
+    LabeledFigure -> FigureDecorator [arrowhead=empty];
+  }
+  subgraph cluster_strategy {
+    label="Поведенческий · Стратегия"; fontname="DejaVu Sans"; color="#b7c8dc";
+    MeasurementStrategy [label="{«abstract» MeasurementStrategy|+ calculate(figure)\l}", fillcolor="#dfeafa"];
+    AreaStrategy [label="{AreaStrategy|+ calculate(figure)\l}"];
+    PerimeterStrategy [label="{PerimeterStrategy|+ calculate(figure)\l}"];
+    ShapeCalculator [label="{ShapeCalculator|strategy : MeasurementStrategy\l+ calculate(figure)\l}", fillcolor="#fff0cc"];
+    AreaStrategy -> MeasurementStrategy [arrowhead=empty];
+    PerimeterStrategy -> MeasurementStrategy [arrowhead=empty];
+    ShapeCalculator -> MeasurementStrategy [style=dashed, label="использует"];
+  }
+  CircleCreator -> Circle [style=dashed, label="создаёт", constraint=false];
+  RectangleCreator -> Rectangle [style=dashed, constraint=false];
+  TriangleCreator -> Triangle [style=dashed, constraint=false];
+  FigureDecorator -> Figure [style=dashed, label="оборачивает", constraint=false];
+  MeasurementStrategy -> Figure [style=dashed, label="вычисляет", constraint=false];
+}

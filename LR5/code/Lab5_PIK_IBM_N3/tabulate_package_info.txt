@@ -1,0 +1,10 @@
+Name: tabulate
+Version: 0.10.0
+Summary: Pretty-print tabular data
+Home-page: https://github.com/astanin/python-tabulate
+Author: 
+Author-email: Sergey Astanin <s.astanin@gmail.com>
+License-Expression: MIT
+Location: /opt/pyvenv/lib/python3.13/site-packages
+Requires: 
+Required-by: camelot-py
