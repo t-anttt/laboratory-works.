@@ -1,0 +1,30 @@
+test_amount_computation (test_fsm.TestCurrencyBot.test_amount_computation) ... ok
+test_amount_rounding_half_up (test_fsm.TestCurrencyBot.test_amount_rounding_half_up) ... ok
+test_change_pair (test_fsm.TestCurrencyBot.test_change_pair) ... ok
+test_comma_amount (test_fsm.TestCurrencyBot.test_comma_amount) ... ok
+test_eur_rub_rate (test_fsm.TestCurrencyBot.test_eur_rub_rate) ... ok
+test_exactly_three_states (test_fsm.TestCurrencyBot.test_exactly_three_states) ... ok
+test_float_range_or_large_exponent (test_fsm.TestCurrencyBot.test_float_range_or_large_exponent) ... ok
+test_help_preserves_state (test_fsm.TestCurrencyBot.test_help_preserves_state) ... ok
+test_initial_state (test_fsm.TestCurrencyBot.test_initial_state) ... ok
+test_invalid_pair_does_not_change_state (test_fsm.TestCurrencyBot.test_invalid_pair_does_not_change_state) ... ok
+test_isolation_for_different_users (test_fsm.TestCurrencyBot.test_isolation_for_different_users) ... ok
+test_large_amount_rejected (test_fsm.TestCurrencyBot.test_large_amount_rejected) ... ok
+test_nan_and_inf_rejected (test_fsm.TestCurrencyBot.test_nan_and_inf_rejected) ... ok
+test_negative_amount_rejected (test_fsm.TestCurrencyBot.test_negative_amount_rejected) ... ok
+test_non_numeric_amount_rejected (test_fsm.TestCurrencyBot.test_non_numeric_amount_rejected) ... ok
+test_pair_advances_to_amount (test_fsm.TestCurrencyBot.test_pair_advances_to_amount) ... ok
+test_pair_by_name (test_fsm.TestCurrencyBot.test_pair_by_name) ... ok
+test_pair_by_slash (test_fsm.TestCurrencyBot.test_pair_by_slash) ... ok
+test_repeat_same_pair (test_fsm.TestCurrencyBot.test_repeat_same_pair) ... ok
+test_reset_after_switch (test_fsm.TestCurrencyBot.test_reset_after_switch) ... ok
+test_s3_unknown_message (test_fsm.TestCurrencyBot.test_s3_unknown_message) ... ok
+test_start_initializes (test_fsm.TestCurrencyBot.test_start_initializes) ... ok
+test_start_resets_from_s2 (test_fsm.TestCurrencyBot.test_start_resets_from_s2) ... ok
+test_start_resets_from_s3 (test_fsm.TestCurrencyBot.test_start_resets_from_s3) ... ok
+test_zero_amount_rejected (test_fsm.TestCurrencyBot.test_zero_amount_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.001s
+
+OK

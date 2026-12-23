@@ -1,0 +1,17 @@
+digraph currency_fsm {
+    graph [bgcolor="white", rankdir=TB, pad=0.15, nodesep=0.32, ranksep=0.72, fontname="DejaVu Sans", labelloc=t, fontsize=18, label="Три состояния валютного бота"];
+    node [fontname="DejaVu Sans", shape=box, style="rounded,filled", color="#1E4678", fillcolor="#E9F1FC", fontcolor="#16263D", penwidth=1.6, fontsize=14, margin="0.22,0.12"];
+    edge [fontname="DejaVu Sans", fontsize=10, color="#3D5A80", arrowsize=0.85, penwidth=1.25];
+    start [shape=point, label="", color="#3866AC", width=0.12];
+    S1 [label="S1 — Выбор валютной пары"];
+    S2 [label="S2 — Ввод положительной суммы"];
+    S3 [label="S3 — Результат и дальнейшее действие"];
+    start -> S1 [label="начало"];
+    S1 -> S2 [label="пара выбрана"];
+    S2 -> S3 [label="сумма принята / вычислить"];
+    S3 -> S2 [label="«ещё раз»", constraint=false, color="#148064", fontcolor="#16664F"];
+    S3 -> S1 [label="«другая пара»", constraint=false, color="#148064", fontcolor="#16664F"];
+    S1 -> S1 [label="ошибка / подсказка", fontcolor="#924D16", color="#AD6C2C"];
+    S2 -> S2 [label="ошибка / подсказка", fontcolor="#924D16", color="#AD6C2C"];
+    S3 -> S3 [label="ошибка / подсказка", fontcolor="#924D16", color="#AD6C2C"];
+}

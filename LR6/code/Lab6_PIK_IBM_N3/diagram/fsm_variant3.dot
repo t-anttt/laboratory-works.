@@ -1,0 +1,19 @@
+digraph currency_fsm {
+    graph [bgcolor="white", rankdir=LR, pad=0.28, nodesep=0.85, ranksep=1.15, fontname="DejaVu Sans", labelloc=t, fontsize=20, label="Конечный автомат • валютный бот • вариант 3"];
+    node [fontname="DejaVu Sans", shape=box, style="rounded,filled", color="#1E4678", fillcolor="#E9F1FC", fontcolor="#16263D", penwidth=1.8, margin="0.24,0.16"];
+    edge [fontname="DejaVu Sans", fontsize=11, color="#3D5A80", arrowsize=0.9, penwidth=1.5];
+    start [shape=point, label="", color="#3866AC", width=0.15];
+    S1 [label="S1\nВыбор пары\nUSD → EUR, EUR → RUB и др."];
+    S2 [label="S2\nВвод суммы\nПоложительное число"];
+    S3 [label="S3\nРезультат\n«ещё раз» / «другая пара»"];
+    start -> S1 [label="начало"];
+    S1 -> S2 [label="корректная пара / запрос суммы"];
+    S2 -> S3 [label="сумма > 0 / конвертация"];
+    S3 -> S2 [label="«ещё раз» / новая сумма", constraint=false, color="#208567", fontcolor="#16664F"];
+    S3 -> S1 [label="«другая пара» / выбор", constraint=false, color="#208567", fontcolor="#16664F"];
+    S1 -> S1 [label="ошибка / подсказка", color="#AD6C2C", fontcolor="#924D16"];
+    S2 -> S2 [label="ошибка / подсказка", color="#AD6C2C", fontcolor="#924D16"];
+    S3 -> S3 [label="ошибка / подсказка", color="#AD6C2C", fontcolor="#924D16"];
+    info [shape=note, fillcolor="#F7FAFF", color="#7B94BD", label="Из любого состояния:\n/start → S1 (сброс)\n/help → состояние не меняется", fontsize=11];
+    {rank=same; S2; info;}
+}
